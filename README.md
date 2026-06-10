@@ -1,4 +1,4 @@
-# EFIMVC
+# CDAL
 
 Code of ICML 2026 "Causal Disentangled Anchor Learning for Scalable Fair Multi-view Clustering"
 
